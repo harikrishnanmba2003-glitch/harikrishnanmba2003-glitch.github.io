@@ -1,9 +1,10 @@
-Remo Joshuva R - The Series (ready-to-open portfolio)
+Remo Joshuva R - The Series (portfolio)
 
-To open: double-click index.html. It opens in your web browser.
-No installing and no server needed. Keep all the files in this folder together.
+Live: https://harikrishnanmba2003-glitch.github.io/
 
-The headline fonts load from the internet (Google Fonts). Without internet the
-site still works, with plainer fonts.
+index.html is the whole site in one file: the code, styles, photo and
+resume PDF are all inside it. Download it and double-click to open it
+offline, or keep it here for GitHub Pages.
 
-To put it online, upload everything in this folder to GitHub Pages, Netlify or Vercel.
+The other files (portrait.webp, Remo_Joshuva_R_Resume.pdf, favicon.svg)
+are kept so older direct links to them keep working.
